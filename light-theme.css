@@ -1,0 +1,50 @@
+/* Warm-white editorial theme. Layout remains in styles.css. */
+:root{color-scheme:light;--bg:#f6f4ef;--ink:#202c39;--muted:#596573;--accent:#285b86;--line:#d9dddF;--panel:#ffffff}
+body{background:#f6f4ef;color:var(--ink)}
+.sidebar{background:#fff;border-color:#d9dddF;border-radius:12px;box-shadow:0 2px 8px #24344308}
+.brand{color:#516173}.profile{border-color:#e2e5e8}.profile p{color:#596573}.avatar{background:#edf1f4;color:#285b86;border:1px solid #ccd6df;box-shadow:none;border-radius:12px}.profile h2{color:#202c39}
+nav a{color:#526171}nav a:hover{background:#f3f5f6;border-color:#e1e5e8}nav a.active{background:#e8eff5;border-color:#cbd9e5;color:#214d74;box-shadow:none}nav a.active svg{stroke:#285b86}.collapse,.mobile-toggle{background:#f0f3f5;border-color:#cbd5de;color:#285b86}.sidebar footer>a{background:#fff;border-color:#cbd5de;color:#285b86}.sidebar footer p{color:#65717b}
+.intro h1,.education-intro h1,.skills-intro h1,.portfolio-intro h1{color:#202c39;font-weight:650}.intro h1 span,.skills-intro h1 span,.portfolio-accent{color:#285b86}.eyebrow{color:#285b86}.meta>*{background:transparent;border-color:#d5dce2;color:#42596c}.meta a:hover{background:#e8eff5}
+.about-card,.page-card,.education-card,.contact-links a{background:#fff;border:1px solid #d8dde2;border-radius:10px;box-shadow:0 2px 7px #1b304408}.about-card{grid-template-columns:1fr}.art{display:none}.about-copy .section-title{color:#202c39}.about-copy p{color:#465565}.page-card:before{display:none}.page-card h2,.interest h3{color:#202c39}.page-card p,.page-card li{color:#465565}
+.interest{background:#fff;border-color:#d8dde2;border-radius:9px;box-shadow:none}.interest .symbol{background:#f0f3f5;border-color:#dce2e7;color:#285b86}.interest p{color:#596573}.section-heading p{color:#596573}
+.tag{background:#f1f4f6;color:#37536a;border-color:#dbe2e7;border-radius:5px}.button{background:#285b86;border-color:#285b86;color:#fff;box-shadow:none}.button:hover{background:#204b70}.button.secondary{background:#eef3f7;border-color:#cbd9e4;color:#285b86}.button.secondary:hover{background:#e0eaf2}
+.education-date{background:#f1f4f6;border-color:#d7dfe6;color:#42596c}.education-result{background:#f7f8f9;border-color:#d8e0e6;color:#596573}.education-result strong{color:#202c39}.education-result small{color:#285b86}.education-marker{background:#fff;border-color:#93acc2;color:#285b86;box-shadow:0 0 0 7px #f6f4ef}.education-timeline:before{background:#b8c8d5}.education-heading h2 span{color:#285b86}.education-card h3{color:#42596c}
+.skill-highlights article,.skill-highlights article:nth-child(2),.skill-highlights article:nth-child(3){background:#fff;border-color:#d8dde2;border-radius:10px;box-shadow:none}.highlight-icon,.skill-highlights article:nth-child(2) .highlight-icon,.skill-highlights article:nth-child(3) .highlight-icon{background:#f1f4f6;border:1px solid #d5dfe7;color:#285b86;border-radius:12px}.skill-highlights h2{color:#202c39}.skill-highlights p{color:#596573}
+.skill-section{background:#fff;border-color:#d8dde2;border-radius:10px;box-shadow:none}.skill-section>h2{color:#202c39;border-left-color:#7296b4}.skill-item{background:#f8f9fa;border-color:#e2e6e9;border-radius:8px}.skill-emblem[class]{background:#fff;border:1px solid #d9e1e7;box-shadow:none}.skill-detail h3{color:#263647}.skill-detail p{color:#596573}.skill-detail svg{stroke:#637b90}.skill-rule{background:#b8cbdc;height:2px}
+.contact-links a{border-top:2px solid #7c9bb7}.contact-links strong{color:#285b86}.contact-links small{color:#596573}.empty{background:#fff;border-color:#d8dde2;color:#596573;box-shadow:none}.bottom{border-color:#d7dde2;color:#65717b}
+.portfolio-kicker{color:#596573}.project-filters{background:#fff;border-color:#d5dde4;border-radius:9px}.project-filters button{color:#46596b;border-radius:6px}.project-filters button:hover{background:#f1f4f6}.project-filters button.selected{background:#285b86;border-color:#285b86;color:#fff;box-shadow:none}.project-count{color:#596573}
+.project-card,.project-leaf,.project-violet,.project-amber{--project:#285b86;background:#fff;border:1px solid #d8dde2;border-top:2px solid #92aabd;border-radius:10px;box-shadow:0 2px 7px #1b304408}.project-card h2{color:#244b6b}.project-status{background:#f2f5f7;border-color:#dbe2e7;color:#486074}.project-badge{background:#f4f6f7;border:1px solid #d5dfe6;color:#456b88}.project-type{color:#596573}.project-tags .tag{background:#f1f4f6;border-color:#dbe2e7;color:#37536a}.project-description{color:#465565}.project-detail{background:#f6f7f8;border-left-color:#94acbf;color:#596573}.project-links{border-color:#e0e5e9}.project-links a{background:#fff;border-color:#bdcdd9;color:#285b86}.project-links a:hover{background:#eef3f7;border-color:#7f9cb4}.project-links .project-demo{background:#285b86;border-color:#285b86;color:#fff}.project-links .project-demo:hover{background:#204b70}
+a:focus-visible,button:focus-visible{outline:3px solid #477ea9;outline-offset:3px}
+@media(max-width:760px){.menu-open .sidebar{box-shadow:14px 0 45px #1e2d3b25}.education-marker{box-shadow:0 0 0 4px #f6f4ef}}
+
+.language-list{display:grid;gap:24px}.language-item{display:flex;align-items:center;gap:18px}.language-item img{flex:0 0 54px;width:54px;height:54px;object-fit:cover;border:3px solid #c0cbd2;border-radius:50%;background:#fff}.language-item h3{font-size:18px;line-height:1.4;margin:0 0 6px;color:#263647}.language-item p{font-size:16px;line-height:1.65;color:#596573;margin:0}@media(max-width:560px){.language-item{align-items:flex-start;gap:13px}.language-item h3{font-size:17px}.language-item p{font-size:15px}}
+
+.avatar.profile-photo{display:block;width:120px;height:120px;object-fit:cover;object-position:50% 30%;border:1px solid #ccd6df;border-radius:12px;background:#fff;padding:0;}
+
+/* Restrained grey surfaces separate content from the warm-white page. */
+:root{--card-surface:#e9edf0;--card-border:#c9d1d8;--card-inner:#f7f9fa}
+.about-card,.page-card,.education-card,.interest,.contact-links a,.empty,
+.skill-highlights article,.skill-highlights article:nth-child(2),.skill-highlights article:nth-child(3),
+.project-card,.project-leaf,.project-violet,.project-amber{
+ background:var(--card-surface);border-color:var(--card-border);box-shadow:0 2px 5px #23344506;
+}
+.skill-section{background:#eef1f3;border-color:var(--card-border);box-shadow:none}
+.skill-item{background:var(--card-inner);border-color:#d1d9e0}
+.highlight-icon,.skill-highlights article:nth-child(2) .highlight-icon,.skill-highlights article:nth-child(3) .highlight-icon,
+.interest .symbol,.project-badge{background:#f8fafb;border-color:#c5d0d9}
+.education-date,.education-result,.tag,.project-tags .tag,.project-status{background:#f7f9fa;border-color:#cbd5de}
+.project-detail{background:#f7f9fa;color:#4e5e6e}.project-links{border-top-color:#c8d2da}
+.language-item+.language-item{border-top:1px solid #d2d9df;padding-top:24px}
+
+/* Semibold grey sidebar navigation. */
+.sidebar nav a{font-weight:600;color:#5a616b}.sidebar nav svg{stroke:currentColor;stroke-width:2}.sidebar nav a:hover{color:#424a55;background:#edf0f2}.sidebar nav a.active{font-weight:650;color:#434c58;background:#e7ebef;border-color:#cbd2da}.sidebar nav a.active svg{stroke:currentColor}
+
+/* First-page links match the sidebar typography and icon colour. */
+.meta>*{display:inline-flex;align-items:center;gap:8px;font-family:inherit;font-size:15px;font-weight:600;color:#5a616b}.meta svg{width:18px;height:18px;flex-shrink:0;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.meta svg.brand-icon{fill:currentColor;stroke:none}.meta a:hover{color:#424a55;background:#edf0f2}
+
+/* User-supplied project images within circular badges. */
+.project-badge{overflow:hidden}.project-badge img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}.project-ocean .project-badge img{object-position:50% 35%}
+
+.education-marker.education-logo{overflow:hidden;background:#fff;padding:2px}.education-logo img{display:block;width:100%;height:100%;object-fit:contain}
+
+.project-ocean .project-badge img{object-position:50% 50%}

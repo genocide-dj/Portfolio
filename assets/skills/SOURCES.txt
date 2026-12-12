@@ -1,0 +1,4 @@
+Technology logos: Devicon (https://github.com/devicons/devicon), MIT license.
+Anthropic, Ultralytics and IBM logos: Simple Icons (https://simpleicons.org), CC0; trademarks belong to their owners.
+YOLO uses the Ultralytics mark. Qiskit Aer uses the Qiskit mark. IBM Quantum Runtime uses IBM.
+Concept pictograms for REST APIs, SQL, EfficientNet-B3, RAG, Grad-CAM, and CS concepts are custom SVGs, not official logos.
